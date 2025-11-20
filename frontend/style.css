@@ -1,0 +1,21 @@
+#notifyBox {
+    width: 250px;
+    background: #2d3436;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    display: none;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    font-family: Arial, sans-serif;
+}
+
+.show {
+    display: block;
+}
+
+.hide {
+    display: none;
+}
